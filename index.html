@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dr. Swati | Premium Dental Care</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Poppins', sans-serif; }
+        body { background-color: #f8fcfd; color: #333; }
+
+        /* HEADER */
+        header {
+            display: flex; justify-content: space-between; align-items: center;
+            padding: 20px 5%; background: #fff; box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+            position: sticky; top: 0; z-index: 1000;
+        }
+        .logo { font-size: 22px; font-weight: 700; color: #007bff; display: flex; align-items: center; gap: 8px; }
+        .btn-book {
+            padding: 10px 25px; background: #007bff; color: #fff; border-radius: 50px;
+            text-decoration: none; font-weight: 600; transition: 0.3s;
+        }
+        .btn-book:hover { background: #0056b3; box-shadow: 0 5px 15px rgba(0, 123, 255, 0.3); }
+
+        /* HERO SECTION */
+        .hero {
+            display: flex; align-items: center; padding: 60px 5%; gap: 40px;
+            background: linear-gradient(to right, #e3f2fd, #fff);
+        }
+        .hero-text { flex: 1; }
+        .hero-text h1 { font-size: 45px; line-height: 1.2; color: #222; margin-bottom: 15px; }
+        .hero-text h1 span { color: #007bff; }
+        .hero-text p { color: #666; margin-bottom: 30px; font-size: 16px; line-height: 1.6; }
+        
+        .hero-img { flex: 1; text-align: center; }
+        .hero-img img {
+            width: 90%; border-radius: 20px 20px 0 20px;
+            box-shadow: 20px 20px 0 #007bff;
+        }
+
+        /* SERVICES */
+        .section { padding: 60px 5%; text-align: center; }
+        .sec-title { font-size: 30px; font-weight: 700; margin-bottom: 40px; color: #222; }
+        
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; }
+        
+        .card {
+            background: #fff; padding: 30px; border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.05); transition: 0.3s; border: 1px solid #eee;
+        }
+        .card:hover { transform: translateY(-10px); border-color: #007bff; }
+        .card i { font-size: 40px; color: #007bff; margin-bottom: 20px; }
+        .card h3 { font-size: 20px; margin-bottom: 10px; }
+        .card p { font-size: 13px; color: #777; line-height: 1.6; }
+
+        /* APPOINTMENT FORM */
+        .appointment {
+            background: #007bff; color: #fff; padding: 60px 5%;
+            display: flex; justify-content: center; align-items: center;
+        }
+        .form-box {
+            background: #fff; padding: 40px; border-radius: 20px; width: 100%; max-width: 500px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+        }
+        .form-box h3 { color: #222; margin-bottom: 20px; text-align: center; font-size: 24px; }
+        
+        input, select {
+            width: 100%; padding: 12px; margin-bottom: 15px; border: 1px solid #ddd;
+            border-radius: 8px; outline: none; font-size: 14px;
+        }
+        .btn-submit {
+            width: 100%; padding: 12px; background: #222; color: #fff; border: none;
+            border-radius: 8px; font-weight: bold; cursor: pointer; font-size: 16px;
+        }
+
+        /* FOOTER */
+        footer { background: #222; color: #fff; text-align: center; padding: 20px; font-size: 13px; }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .hero { flex-direction: column-reverse; text-align: center; padding: 40px 5%; }
+            .hero-img img { width: 100%; margin-bottom: 30px; box-shadow: 10px 10px 0 #007bff; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo"><i class="fas fa-tooth"></i> White Space Dental</div>
+        <a href="#book" class="btn-book">Book Appointment</a>
+    </header>
+
+    <section class="hero">
+        <div class="hero-text">
+            <h1>We Create <br> <span>Beautiful Smiles</span></h1>
+            <p>Experience pain-free and premium dental care with Dr. Swati using the latest technology. Your smile is our priority.</p>
+            <a href="#book" class="btn-book">Free Consultation</a>
+        </div>
+        <div class="hero-img">
+            <!-- Doctor Image (Demo) -->
+            <img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?q=80&w=600" alt="Doctor">
+        </div>
+    </section>
+
+    <section class="section">
+        <h2 class="sec-title">Our Premium Services</h2>
+        <div class="grid">
+            <div class="card">
+                <i class="fas fa-teeth"></i>
+                <h3>Teeth Whitening</h3>
+                <p>Get a sparkling white smile in just one session with our advanced laser technology.</p>
+            </div>
+            <div class="card">
+                <i class="fas fa-user-md"></i>
+                <h3>Root Canal</h3>
+                <p>Painless root canal treatment to save your natural teeth and relieve pain instantly.</p>
+            </div>
+            <div class="card">
+                <i class="fas fa-smile"></i>
+                <h3>Cosmetic Dentistry</h3>
+                <p>Smile designing, veneers, and alignments to give you the perfect Hollywood smile.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="appointment" id="book">
+        <div class="form-box">
+            <h3>Book Your Visit</h3>
+            <form onsubmit="bookNow(); return false;">
+                <input type="text" id="name" placeholder="Your Name" required>
+                <input type="text" id="phone" placeholder="Phone Number" required>
+                <select id="service">
+                    <option>General Checkup</option>
+                    <option>Teeth Whitening</option>
+                    <option>Root Canal</option>
+                    <option>Braces / Aligners</option>
+                </select>
+                <input type="date" required>
+                <button type="submit" class="btn-submit">Confirm Appointment</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 White Space Dental. Designed by Digital Joyanta.</p>
+    </footer>
+
+    <script>
+        function bookNow() {
+            let name = document.getElementById("name").value;
+            let service = document.getElementById("service").value;
+            alert(Thank you ${name}! Your appointment request for ${service} has been sent.);
+        }
+    </script>
+
+</body>
+</html>
